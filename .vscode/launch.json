@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Number Game",
+            "request": "launch",
+            "mainClass": "Number",
+            "vmArgs": "-Dfile.encoding=UTF-8"
+        }
+    ]
+}
